@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <h3>Design Engineer · ProductDesigner · Developer</h3>
+  <h3>Software Engineer · ProductDesigner · AI/ML Developer</h3>
 
   <p>
     I turn ideas into thoughtful digital experiences.<br/>
